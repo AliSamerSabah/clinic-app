@@ -1,0 +1,4 @@
+app.localhost {
+	tls internal
+	reverse_proxy localhost:2010
+}

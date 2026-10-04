@@ -112,7 +112,7 @@ function RootDocument() {
               }}
             >
               How Are You Today Doctor{" "}
-              {import.meta.env.VITE_ISTESTING === "true" ? "" : "Samer"} ?
+              {import.meta.env.VITE_ISTESTING === "true" ? "Samer" : "Samer"} ?
             </m.h1>
           </div>
         ) : (

@@ -91,7 +91,7 @@ function App() {
             Welcome To Surgical Clinic App
           </m.h1>
 
-          <m.h2 variants={item}>How Are You Today , Dear Surgeon ?</m.h2>
+          <m.h2 variants={item}>How Are You Today , Dr Samer ?</m.h2>
 
           <m.h3 variants={item}></m.h3>
 

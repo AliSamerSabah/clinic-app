@@ -26,7 +26,7 @@ const config = defineConfig({
     nitro({ preset: "node-server" }),
   ],
   server: {
-    port: 8000,
+    port: 2010,
   },
 })
 
